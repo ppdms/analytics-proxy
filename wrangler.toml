@@ -1,0 +1,9 @@
+name = "analytics-proxy"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+workers_dev = false
+
+routes = [
+  { pattern = "ppdms.gr/analytics/*", zone_name = "ppdms.gr" },
+  { pattern = "img.ppdms.gr/analytics/*", zone_name = "ppdms.gr" },
+]
